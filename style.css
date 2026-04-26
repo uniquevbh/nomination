@@ -1,0 +1,126 @@
+/* Official Notice Style - Minimalist & Formal */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.5;
+    padding: 1in; /* Standard margin for documents */
+    display: flex;
+    justify-content: center;
+}
+
+.profile-container {
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Header Section */
+header {
+    border-bottom: 2px solid #000000;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.header-text {
+    flex: 1;
+}
+
+.header-text h1 {
+    font-size: 24pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.post-applied {
+    font-size: 12pt;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.candidate-meta {
+    font-size: 11pt;
+}
+
+.candidate-meta span {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.profile-photo-container {
+    width: 120px;
+    height: 150px;
+    border: 1px solid #000000;
+    margin-left: 20px;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Main Content */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+section h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.intro-text, .suitability-text, .vision-text, .exp-list {
+    font-size: 11pt;
+    text-align: justify;
+}
+
+/* Skills List */
+.skills-grid {
+    display: block;
+}
+
+.skill-tag {
+    display: list-item;
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-bottom: 5px;
+}
+
+/* Experience List */
+.exp-item {
+    margin-bottom: 15px;
+}
+
+.exp-item h3 {
+    font-size: 11pt;
+    font-weight: 700;
+}
+
+@media print {
+    body { padding: 0; }
+}
+
+@media (max-width: 600px) {
+    body { padding: 20px; }
+    header { flex-direction: column-reverse; align-items: center; text-align: center; }
+    .profile-photo-container { margin: 0 0 20px 0; }
+}
